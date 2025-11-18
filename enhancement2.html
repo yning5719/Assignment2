@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title> Root Flower </title>
+  <meta charset="utf-8" />
+  <meta name="description" content="Web Development" />
+  <meta name="keywords"    content="Root Flower_Index" />
+  <meta name="author"      content="Chloe You Ning NGUI" />
+  <link href="styles/style.css" rel="stylesheet" type="text/css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="images/rootflower_logo.jpg">
+  <script src="js/enhancements.js"></script>
+</head>
+
+<body>
+	<nav>
+		<input type="checkbox" id="menu-toggle">
+		<label for="menu-toggle" class="menu-icon">&#9776;</label>
+		<ul>
+			<li><a href="index.html" class="brand">
+			<img src="images/rootflower_logo.jpg" alt="The Root Flower & Gift" class="nav-logo">
+				The Root Flower & Gift</a></li>
+			<li><a href="">Product</a>
+				<ul class="submenu">
+					<li><a href="product1.html">Hand Bouquet</a></li>
+					<li><a href="product2.html">Decorations</a></li>
+				</ul>
+			</li>
+			<li><a href="">Activities</a>
+				<ul class="submenu">
+					<li><a href="workshop.html">Workshop</a></li>
+					<li><a href="promotion.html">Promotion</a></li>
+				</ul>
+			</li>
+			<li><a href="register.html">Register</a></li>
+			<li><a href="enquiry.html">Enquiry</a></li>
+			<li><a href="profile.html">Profile</a></li>
+		</ul>
+	</nav>
+	
+	<header class="page-header">
+        <h1>Enhancement2 (Javascript)</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Enhancement2</p>
+    </header>
+	
+	<div class="container">
+	<main>
+	<section class="enhancement">
+			<h2>1. JavaScript Typing Text Effect</h2>
+			<div class="enhancement-container">
+			<img src="images/enhancement1.jpg" alt="enhancement" class="enhancement-photo">
+			</div>
+			<p>This enhancement implements a typewriter-style animation for the page header title, where the text appears character by character as if being typed in real-time. The animation includes safety checks to ensure smooth operation and falls back to displaying the full text immediately if any errors occur. After completion, it adds a blinking cursor effect that pulses beside the finished title to mimic a text editor interface.</p>
+			<p>References: </p>
+			<ul>
+			<li>"Typing Text Animation using HTML CSS and Javascript | No Plugins" <a href="https://youtu.be/TSpw3tXtnEM?si=GFOWJEV0Rgg54PDC">https://youtu.be/TSpw3tXtnEM?si=GFOWJEV0Rgg54PDC</a></li>  
+			</ul>
+			<br>
+			<a href="product1.html" class="btn1">hand bouquet</a>
+			<a href="product2.html" class="btn1">decorations</a>
+			<a href="promotion.html" class="btn1">promotion</a>
+			<a href="workshop.html" class="btn1">workshop</a>
+			<a href="register.html" class="btn1">register</a>
+			<a href="enquiry.html" class="btn1">enquiry</a>
+			<a href="profile.html" class="btn1">profile</a>
+	</section>
+	
+	<section class="enhancement">
+			<h2>2. Hide Header on Scroll Down and Show on Scroll Up </h2>
+			<div class="enhancement-container">
+			<img src="images/enhancement2.jpg" alt="enhancement" class="enhancement-photo">
+			</div>
+			<p>This enhancement creates a scroll-based header behavior where the hero section gradually fades out as users scroll down the page, creating a smooth transition effect. The navigation bar remains fixed at the top with high visibility to ensure constant access to menu options regardless of scrolling position. The hero section's opacity decreases proportionally to the scroll distance, disappearing completely after scrolling 400 pixels while maintaining a smooth 0.4-second transition.</p>
+			<p>References: </p>
+			<ul>
+			<li>"Hide Header on Scroll Down Show on Scroll Up | Vanilla Javascript" <a href="https://youtu.be/8jcWvilmBUA?si=zj4BPUCsH70-GHAO">https://youtu.be/8jcWvilmBUA?si=zj4BPUCsH70-GHAO</a></li>  
+			</ul>
+			<a href="index.html" class="btn1">index</a>
+	</section>
+	
+	<section class="enhancement">
+			<h2>3. Automatic Image Slider</h2>
+			<div class="enhancement-container">
+			<img src="images/enhancement3.jpg" alt="enhancement" class="enhancement-photo">
+			</div>
+			<p>This enhancement creates an automated image slider that cycles through five slides with smooth horizontal transitions every 4 seconds. Users can manually control the slideshow by clicking navigation dots, which temporarily pauses the auto-advance feature before resuming. The slider features infinite looping by seamlessly resetting to the first slide after reaching the end, maintaining consistent slide dimensions across different screen sizes through responsive width calculations.</p>
+			<p>References: </p>
+			<ul>
+			<li>"Responsive Image Slider With Auto-sliding And Full Controls | HTML,CSS & Pure JavaScript" <a href="https://youtu.be/57pXPbTRhCc?si=n4RR8R-htKQuhp7G">https://youtu.be/57pXPbTRhCc?si=n4RR8R-htKQuhp7G</a></li>
+			<li>"Image Slider - With Auto-play & Manual Navigation Buttons - Using CSS, HTML & Javascript" <a href="https://youtu.be/VcRuVYYH3SE?si=e4jSTbagAU7dA3JQ">https://youtu.be/VcRuVYYH3SE?si=e4jSTbagAU7dA3JQ</a></li>  
+			</ul>
+			<a href="index.html" class="btn1">index</a>
+			<a href="workshop.html" class="btn1">workshop</a>
+			<a href="promotion.html" class="btn1">promotion</a>
+	</section>
+	
+	<section class="enhancement">
+			<h2>4. Responsive Infinite Carousel Animation </h2>
+			<div class="enhancement-container">
+			<img src="images/enhancement4.jpg" alt="enhancement" class="enhancement-photo">
+			</div>
+			<p>This enhancement creates a seamless infinite carousel by duplicating all original slide elements and appending them to the end of the carousel track. This duplication technique allows for smooth, continuous looping without visible gaps or jumps when transitioning from the last slide back to the first. The system automatically detects and processes multiple carousels on the page while ensuring each track is only cloned once to maintain optimal performance.</p>
+			<p>References: </p>
+			<ul>
+			<li>"Responsive Infinite Carousel Animation Using HTML CSS JavaScript" <a href="https://youtu.be/mWBT2NulfZ4?si=k-6MoHPjqpGqxbsS">https://youtu.be/mWBT2NulfZ4?si=k-6MoHPjqpGqxbsS</a></li>  
+			<li>"Build Infinite Carousel Animations in 4 Minutes" <a href="https://youtu.be/KD1Yo8a_Qis?si=5lqRPKpXG7xRuoHS">https://youtu.be/KD1Yo8a_Qis?si=5lqRPKpXG7xRuoHS</a></li>  
+			</ul>
+			<a href="product1.html" class="btn1">hand bouquet</a>
+			<a href="product2.html" class="btn1">decorations</a>
+	</section>
+	
+	<section class="enhancement">
+			<h2>5. Cards with Hover Overlay Animation </h2>
+			<div class="enhancement-container">
+			<img src="images/enhancement5.jpg" alt="enhancement" class="enhancement-photo">
+			</div>
+			<p>This enhancement creates interactive hover effects for product cards where the image smoothly scales up while a semi-transparent overlay expands to cover the entire card when users hover with their cursor. For touchscreen devices, the same animation triggers with a single tap, functioning as a toggle that can both activate and deactivate the effect. The transitions provide visual feedback that enhances user engagement while maintaining smooth, responsive interactions across different input methods.</p>
+			<p>References: </p>
+			<ul>
+			<li>"Image Card Hover Animation in HTML CSS & JavaScript | Profile Card UI Design" <a href="https://youtu.be/pGW3IE1-Ffg?si=IXw7z1lgjG0z2Lmd">https://youtu.be/pGW3IE1-Ffg?si=IXw7z1lgjG0z2Lmd</a></li>  
+			</ul>
+			<a href="product1.html" class="btn1">hand bouquet</a>
+			<a href="product2.html" class="btn1">decorations</a>
+	</section>
+
+	<section class="enhancement">
+			<h2>6. Responsive Testimonial Slider HTML CSS JavaScript </h2>
+			<div class="enhancement-container">
+			<img src="images/enhancement6.jpg" alt="enhancement" class="enhancement-photo">
+			</div>
+			<p>This enhancement creates a circular testimonial slider that displays three cards simultaneously: one active card in the center, with previous and next cards visible on either side. Users can navigate through testimonials using next and previous buttons, which cycle through the cards in an infinite loop without reaching an end point. The slider automatically organizes the card positions on initialization, creating a visually balanced presentation that highlights the current testimonial while providing context of adjacent content.</p>
+			<p>References: </p>
+			<ul>
+			<li>"Responsive Testimonial Slider HTML CSS JavaScript" <a href="https://youtu.be/dWqQXLWPOLs?si=xOQC_LvyMA0UtTM2">https://youtu.be/dWqQXLWPOLs?si=xOQC_LvyMA0UtTM2</a></li>  
+			</ul>
+			<a href="workshop.html" class="btn1">workshop</a>
+	</section>
+
+	<section class="enhancement">
+			<h2>7. Expanding Animation on Click </h2>
+			<div class="enhancement-container">
+			<img src="images/enhancement7.jpg" alt="enhancement" class="enhancement-photo">
+			</div>
+			<p>This enhancement creates an accordion-style card system where clicking any card automatically expands it while simultaneously collapsing all other cards. The first card is set to be expanded by default when the page loads, ensuring content is immediately visible to users. This interactive pattern provides an organized way to browse multiple content sections while conserving screen space and maintaining a clean, focused layout.<p>References: </p>
+			<ul>
+			<li>"Expanding Animated Card Using HTML, CSS and JavaScript | JavaScript Tutorial | Web Design University" <a href="https://youtu.be/q9fEITiRSoU?si=4LUJKwJfMOiMQ749">https://youtu.be/q9fEITiRSoU?si=4LUJKwJfMOiMQ749</a></li>  
+			<li>"Create EXPANDING Card Slider Magic with HTML CSS and JS!" <a href="https://youtu.be/YM8pMn_pAE8?si=eabZGAFrQPSTiUJu">https://youtu.be/YM8pMn_pAE8?si=eabZGAFrQPSTiUJu</a></li>  
+			</ul>
+			<a href="product1.html" class="btn1">hand bouquet</a>
+			<a href="product2.html" class="btn1">decorations</a>
+	</section>	
+	
+	<section class="enhancement">
+			<h2>8. Form Hint on Hover </h2>
+			<div class="enhancement-container">
+			<img src="images/enhancement8.jpg" alt="enhancement" class="enhancement-photo">
+			</div>
+			<p>This enhancement creates contextual form hints that appear when users focus on input fields, providing immediate guidance without cluttering the interface. The hints automatically disappear when users move to another field, with a slight delay to ensure smooth transitions between elements. This system maintains a clean form layout while offering on-demand assistance exactly when users need it during data entry.</p>
+			<p>References: </p>
+			<ul>
+			<li>"Build a Custom Tooltip in JavaScript | Taught by Laurence Svekis" <a href="https://youtu.be/fDYc5r_TUCo?si=4Dbq2hAeA7t4m_ET">https://youtu.be/fDYc5r_TUCo?si=4Dbq2hAeA7t4m_ET</a></li>  
+			<li>"Using "onmouseover" to display a tooltip in JavaScript" <a href="https://stackoverflow.com/questions/22784677/using-onmouseover-to-display-a-tooltip-in-javascript">https://stackoverflow.com/questions/22784677/using-onmouseover-to-display-a-tooltip-in-javascript</a></li>
+			</ul>
+			<a href="register.html" class="btn1">register</a>
+			<a href="enquiry.html" class="btn1">enquiry</a>
+	</section>	
+	</main>
+	</div>
+
+	<footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>The Root Flower & Gift</h3>
+                <p>Nurturing connections through the beauty of flowers and thoughtful gifts since 2010.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/theRootFlowerGift/"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/root.flowersss/"><i class="fab fa-instagram"></i></a>
+					<a href="https://api.whatsapp.com/send?phone=%2B60143399709&context"><i class="fab fa-whatsapp"></i></a>					
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="acknowledgement.html">Acknowledgement</a>
+                <a href="enhancement.html">Enhancement</a>
+				
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Lorong Bdc, 93350 Kuching, Sarawak</p>
+                <p><i class="fas fa-phone"></i>+6014-339 9709</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 The Root Flower & Gift. All rights reserved.</p>
+        </div>
+    </footer>
+	
+</body>
+</html>

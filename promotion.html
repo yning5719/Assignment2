@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title> Root Flower </title>
+  <meta charset="utf-8" />
+  <meta name="description" content="Web Development" />
+  <meta name="keywords"    content="Root Flower_Index" />
+  <meta name="author"      content="Chloe You Ning NGUI" />
+  <link href="styles/style.css" rel="stylesheet" type="text/css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" href="images/rootflower_logo.jpg">
+</head>
+
+<body>
+	<nav>
+		<input type="checkbox" id="menu-toggle">
+		<label for="menu-toggle" class="menu-icon">&#9776;</label>
+		<ul>
+			<li><a href="index.html" class="brand">
+			<img src="images/rootflower_logo.jpg" alt="The Root Flower & Gift" class="nav-logo">
+				The Root Flower & Gift</a></li>
+			<li><a href="">Product</a>
+				<ul class="submenu">
+					<li><a href="product1.html">Hand Bouquet</a></li>
+					<li><a href="product2.html">Decorations</a></li>
+				</ul>
+			</li>
+			<li><a href="">Activities</a>
+				<ul class="submenu">
+					<li><a href="workshop.html">Workshop</a></li>
+					<li><a href="promotion.html">Promotion</a></li>
+				</ul>
+			</li>
+			<li><a href="register.html">Register</a></li>
+			<li><a href="enquiry.html">Enquiry</a></li>
+			<li><a href="profile.html">Profile</a></li>
+		</ul>
+	</nav>
+	
+	<div class="social">
+		<ul>
+			<li><a href="enquiry.html"><i class="fas fa-file-circle-question"></i>
+				<span>Enquiry</span></a></li>
+		</ul>
+	</div>
+
+	<header class="page-header">
+        <h1 id="page-title">Promotions</h1>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Activities / Promotion</p>
+    </header>
+		
+	<section class="intro">
+        <div class="intro-content">
+            <div class="intro-text">
+                <h2>Get Lastest Promotion</h2>
+				<br>
+				<p>Enjoy discounts of up to 40% off on our selected floral collections — from timeless roses to vibrant seasonal blooms. At Root Flower Floral, we believe that beautiful flowers should be accessible to everyone, making it easier than ever to celebrate life’s most precious moments without breaking the bank.</p>
+				<p>Shop early and unlock an additional 10% Early Bird offer for even greater savings! Whether you’re surprising a loved one, decorating for a special occasion, or simply brightening your own space, our Early Bird promotions ensure you’ll enjoy the freshest flowers at the best value.</p>
+				<p>Bring home the beauty of flowers at the best price — only at Root Flower Floral. Every bouquet is thoughtfully designed to capture emotions, spread joy, and create memories that last. Don’t miss out on these limited-time offers — perfect blooms are just a click away.</p>
+				<a href="#promotion" class="btn" style="margin-top: 20px;">Know More</a>
+            </div>
+		<div class="intro-image">
+		  <div class="slider">
+			<div class="slides" id="slides">
+			  <!-- Clone of last image for seamless backward loop -->
+			  <div class="slide"><img src="images/promotion_intro5.jpg" alt="intro5"></div>
+
+			  <!-- Actual slides -->
+			  <div class="slide"><img src="images/promotion_intro1.jpg" alt="intro1"></div>
+			  <div class="slide"><img src="images/promotion_intro2.jpg" alt="intro2"></div>
+			  <div class="slide"><img src="images/promotion_intro3.jpg" alt="intro3"></div>
+			  <div class="slide"><img src="images/promotion_intro4.jpg" alt="intro4"></div>
+			  <div class="slide"><img src="images/promotion_intro5.jpg" alt="intro5"></div>
+
+			  <!-- Clone of first image for seamless forward loop -->
+			  <div class="slide"><img src="images/promotion_intro1.jpg" alt="intro1"></div>
+			</div>
+		  </div>
+
+		  <!-- Navigation buttons (linked correctly to actual slides 1–5) -->
+		  <div class="navigation">
+			<label data-index="1"></label>
+			<label data-index="2"></label>
+			<label data-index="3"></label>
+			<label data-index="4"></label>
+			<label data-index="5"></label>
+		  </div>
+		</div>
+		</div>
+	</section>
+	
+	<div class="container">
+    <main>
+        <section class="products" id="promotion">
+            <h2>Promotions</h2>
+            <h3>Latest Promotions :</h3>
+            <p>Enjoy discounts of up to 40% off on selected floral products.</p>
+            <p>Shop early and unlock an extra 10% Early Bird offer for even greater savings.</p>
+            <p>Bring home the beauty of flowers at the best price — only at Root Flower Floral!</p>
+
+            <div class="all-products">
+                <!-- Product 1 -->
+                <article>
+                    <div class="product card__product">
+                        <img src="images/promotion2.jpg" alt="promotion2">
+                        <div class="product-info">
+                            <h4 class="product-title">Graduation Bouquet (M)</h4>
+                            <p class="product-price">RM89</p>
+                        </div>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal">
+                        <div class="modal__card">
+                            <i class="fas fa-times modal__close"></i>
+                            <img src="images/promotion2.jpg" alt="Graduation Bouquet" class="modal__img">
+                            <div class="modal__content">
+                                <h3 class="modal__name">Graduation Bouquet (M)</h3>
+                                <p class="modal__info">
+                                    Celebrate academic achievements with this beautiful graduation bouquet. 
+                                    Perfect for congratulating graduates on their special day.
+                                </p>
+                                <span class="modal__price">RM89</span>
+                            </div>
+                            <div class="modal__buttons">
+                                <a href="enquiry.html" class="modal__button">Enquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article>
+                    <div class="product card__product">
+                        <img src="images/promotion3.jpg" alt="promotion3">
+                        <div class="product-info">
+                            <h4 class="product-title">Crimson Charm (S)</h4>
+                            <p class="product-price">RM59</p>
+                        </div>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal">
+                        <div class="modal__card">
+                            <i class="fas fa-times modal__close"></i>
+                            <img src="images/promotion3.jpg" alt="Crimson Charm" class="modal__img">
+                            <div class="modal__content">
+                                <h3 class="modal__name">Crimson Charm (S)</h3>
+                                <p class="modal__info">
+                                    A charming arrangement of crimson flowers that captures the essence of passion and elegance.
+                                </p>
+                                <span class="modal__price">RM59</span>
+                            </div>
+                            <div class="modal__buttons">
+                                <a href="enquiry.html" class="modal__button">Enquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article>
+                    <div class="product card__product">
+                        <img src="images/promotion4.jpg" alt="promotion4">
+                        <div class="product-info">
+                            <h4 class="product-title">Snacks Bouquet (L)</h4>
+                            <p class="product-price">RM109</p>
+                        </div>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal">
+                        <div class="modal__card">
+                            <i class="fas fa-times modal__close"></i>
+                            <img src="images/promotion4.jpg" alt="Snacks Bouquet" class="modal__img">
+                            <div class="modal__content">
+                                <h3 class="modal__name">Snacks Bouquet (L)</h4>
+                                <p class="modal__info">
+                                    A delightful combination of favorite snacks arranged beautifully. Perfect for birthdays and celebrations.
+                                </p>
+                                <span class="modal__price">RM109</span>
+                            </div>
+                            <div class="modal__buttons">
+                                <a href="enquiry.html" class="modal__button">Enquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article>
+                    <div class="product card__product">
+                        <img src="images/promotion5.jpg" alt="promotion5">
+                        <div class="product-info">
+                            <h4 class="product-title">Pure Grace (M)</h4>
+                            <p class="product-price">RM79</p>
+                        </div>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal">
+                        <div class="modal__card">
+                            <i class="fas fa-times modal__close"></i>
+                            <img src="images/promotion5.jpg" alt="Pure Grace" class="modal__img">
+                            <div class="modal__content">
+                                <h3 class="modal__name">Pure Grace (M)</h3>
+                                <p class="modal__info">
+                                    Elegant white flowers arranged to symbolize purity and grace. Perfect for weddings and special occasions.
+                                </p>
+                                <span class="modal__price">RM79</span>
+                            </div>
+                            <div class="modal__buttons">
+                                <a href="enquiry.html" class="modal__button">Enquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 5 -->
+                <article>
+                    <div class="product card__product">
+                        <img src="images/promotion6.jpg" alt="promotion6">
+                        <div class="product-info">
+                            <h4 class="product-title">Flower Basket (M)</h4>
+                            <p class="product-price">RM89</p>
+                        </div>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal">
+                        <div class="modal__card">
+                            <i class="fas fa-times modal__close"></i>
+                            <img src="images/promotion6.jpg" alt="Flower Basket" class="modal__img">
+                            <div class="modal__content">
+                                <h3 class="modal__name">Flower Basket (M)</h3>
+                                <p class="modal__info">
+                                    A beautiful basket arrangement perfect for home decoration or as a gift for loved ones.
+                                </p>
+                                <span class="modal__price">RM89</span>
+                            </div>
+                            <div class="modal__buttons">
+                                <a href="enquiry.html" class="modal__button">Enquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article>
+                    <div class="product card__product">
+                        <img src="images/promotion7.jpg" alt="promotion7">
+                        <div class="product-info">
+                            <h4 class="product-title">Peach Bliss (M)</h4>
+                            <p class="product-price">RM95</p>
+                        </div>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal">
+                        <div class="modal__card">
+                            <i class="fas fa-times modal__close"></i>
+                            <img src="images/promotion7.jpg" alt="Peach Bliss" class="modal__img">
+                            <div class="modal__content">
+                                <h3 class="modal__name">Peach Bliss (M)</h3>
+                                <p class="modal__info">
+                                    Soft peach-colored flowers that bring warmth and happiness. Ideal for expressing gratitude and appreciation.
+                                </p>
+                                <span class="modal__price">RM95</span>
+                            </div>
+                            <div class="modal__buttons">
+                                <a href="enquiry.html" class="modal__button">Enquire Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+	
+	<section class="products">
+		<h2>Give Away</h2>
+			<p>“Because every moment deserves flowers – don’t miss out on our exclusive giveaway activities!”</p>
+			<p>"Follow, share, and tag your friends for a chance to bring home a blooming surprise!”</p>
+             <figure>
+                    <img src="images/giveaway.jpg" alt="giveaway">
+                    <figcaption>520 GIVE AWAY</figcaption>
+             </figure>
+	</section>
+	</main>
+	</div>
+	
+	<footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>The Root Flower & Gift</h3>
+                <p>Nurturing connections through the beauty of flowers and thoughtful gifts since 2010.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/theRootFlowerGift/"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/root.flowersss/"><i class="fab fa-instagram"></i></a>
+					<a href="https://api.whatsapp.com/send?phone=%2B60143399709&context"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="acknowledgement.html">Acknowledgement</a>
+                <a href="enhancement.html">Enhancement</a>
+				
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Lorong Bdc, 93350 Kuching, Sarawak</p>
+                <p><i class="fas fa-phone"></i>+6014-339 9709</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 The Root Flower & Gift. All rights reserved.</p>
+        </div>
+    </footer>
+		
+	<script src="js/enhancements.js"></script>
+	</body>
+</html>
